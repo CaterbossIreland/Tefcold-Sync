@@ -1,0 +1,8 @@
+services:
+  - type: web
+    name: plytix-image-host-temp
+    runtime: node
+    plan: free
+    autoDeploy: false
+    buildCommand: npm install
+    startCommand: npm start

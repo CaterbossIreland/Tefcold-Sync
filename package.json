@@ -1,0 +1,17 @@
+{
+  "name": "plytix-image-host",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Temporary public image host for Plytix imports",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "generate:csv": "node generate_csv.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
